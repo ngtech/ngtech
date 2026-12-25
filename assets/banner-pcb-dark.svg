@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <!-- Ultra-dark matte obsidian-forest PCB solder mask (matches social-preview-pcb-dark) -->
+  <rect width="1280" height="320" fill="#070F0C"/>
+
+  <!-- Subtle matte copper traces under mask (zero glow) -->
+  <g fill="none" stroke="#122720" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top right bus -->
+    <path d="M 900 0 L 900 62 L 944 106 L 1280 106"/>
+    <path d="M 930 0 L 930 50 L 966 86 L 1280 86"/>
+    <!-- Bottom right bus -->
+    <path d="M 910 320 L 910 264 L 948 226 L 1280 226"/>
+    <path d="M 940 320 L 940 276 L 970 246 L 1280 246"/>
+    <!-- Left-side IC pad stub traces aligned with vias -->
+    <path d="M 1032 134 L 1054 134"/>
+    <path d="M 1032 156 L 1054 156"/>
+    <path d="M 1032 200 L 1054 200"/>
+    <!-- Right-side IC pad breakout traces -->
+    <path d="M 1184 134 L 1220 134 L 1242 156 L 1280 156"/>
+    <path d="M 1184 156 L 1210 156 L 1232 178 L 1280 178"/>
+    <path d="M 1184 200 L 1210 200 L 1232 222 L 1280 222"/>
+  </g>
+
+  <!-- ENIG gold plated vias (left 3 aligned to IC pads 1, 2, 4) -->
+  <g>
+    <circle cx="1032" cy="134" r="6" fill="#070F0C" stroke="#D4A359" stroke-width="2.5"/>
+    <circle cx="1032" cy="156" r="6" fill="#070F0C" stroke="#D4A359" stroke-width="2.5"/>
+    <circle cx="1032" cy="200" r="6" fill="#070F0C" stroke="#D4A359" stroke-width="2.5"/>
+    <circle cx="944" cy="106" r="5.5" fill="#070F0C" stroke="#D4A359" stroke-width="2.2"/>
+    <circle cx="948" cy="226" r="5.5" fill="#070F0C" stroke="#D4A359" stroke-width="2.2"/>
+  </g>
+
+  <!-- Outer silkscreen border -->
+  <rect x="28" y="28" width="1224" height="264" fill="none" stroke="#ECEFE9" stroke-width="2" stroke-opacity="0.82"/>
+
+  <!-- Gold corner fiducial marks -->
+  <g stroke="#D4A359" stroke-width="2" fill="none">
+    <circle cx="54" cy="54" r="9"/><circle cx="54" cy="54" r="2.8" fill="#D4A359"/>
+    <circle cx="1226" cy="54" r="9"/><circle cx="1226" cy="54" r="2.8" fill="#D4A359"/>
+    <circle cx="54" cy="266" r="9"/><circle cx="54" cy="266" r="2.8" fill="#D4A359"/>
+    <circle cx="1226" cy="266" r="9"/><circle cx="1226" cy="266" r="2.8" fill="#D4A359"/>
+  </g>
+
+  <!-- Top silkscreen header -->
+  <text x="86" y="60" font-family="Menlo, Monaco, monospace" font-size="13" font-weight="700" fill="#D4A359" letter-spacing="1.6">NGTECH   |   SYSTEMS · LINUX · DEVOPS · EMBEDDED   |   GREECE</text>
+  <line x1="86" y1="78" x2="1194" y2="78" stroke="#ECEFE9" stroke-width="1" stroke-opacity="0.38"/>
+
+  <!-- Main silkscreen title -->
+  <text x="86" y="152" font-family="Helvetica Neue, Arial, sans-serif" font-size="60" font-weight="700" fill="#ECEFE9" letter-spacing="1.5">NIKOS GEORGAKIS</text>
+  <text x="86" y="198" font-family="Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#D4A359" letter-spacing="2.2">WAREHOUSE &amp; PRODUCTION SYSTEMS</text>
+  <text x="88" y="242" font-family="Menlo, Monaco, monospace" font-size="15.5" fill="#B6C4BD">Full-stack · Label printing · Practical AI/MCP tooling · Civil Eng &amp; IoT</text>
+
+  <!-- Bottom hairline -->
+  <line x1="86" y1="266" x2="900" y2="266" stroke="#ECEFE9" stroke-width="1" stroke-opacity="0.38"/>
+
+  <!-- Compact ENIG IC footprint on far right (NG / EU) -->
+  <g transform="translate(1066, 114)">
+    <rect x="0" y="0" width="106" height="106" fill="#040907" stroke="#ECEFE9" stroke-width="2"/>
+    <circle cx="15" cy="15" r="3.8" fill="#D4A359"/>
+    <text x="53" y="54" text-anchor="middle" font-family="Menlo, Monaco, monospace" font-size="22" font-weight="700" fill="#ECEFE9" letter-spacing="2">NG</text>
+    <text x="53" y="76" text-anchor="middle" font-family="Menlo, Monaco, monospace" font-size="12" fill="#D4A359" letter-spacing="2">EU</text>
+    <!-- Gold pads left & right (centers at y=20, 42, 64, 86 => absolute y=134, 156, 178, 200) -->
+    <g fill="#D4A359">
+      <rect x="-12" y="16" width="12" height="8"/>
+      <rect x="-12" y="38" width="12" height="8"/>
+      <rect x="-12" y="60" width="12" height="8"/>
+      <rect x="-12" y="82" width="12" height="8"/>
+      <rect x="106" y="16" width="12" height="8"/>
+      <rect x="106" y="38" width="12" height="8"/>
+      <rect x="106" y="60" width="12" height="8"/>
+      <rect x="106" y="82" width="12" height="8"/>
+    </g>
+    <!-- Top & bottom pads -->
+    <g fill="#D4A359">
+      <rect x="16" y="-12" width="8" height="12"/>
+      <rect x="38" y="-12" width="8" height="12"/>
+      <rect x="60" y="-12" width="8" height="12"/>
+      <rect x="82" y="-12" width="8" height="12"/>
+      <rect x="16" y="106" width="8" height="12"/>
+      <rect x="38" y="106" width="8" height="12"/>
+      <rect x="60" y="106" width="8" height="12"/>
+      <rect x="82" y="106" width="8" height="12"/>
+    </g>
+  </g>
+</svg>

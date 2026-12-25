@@ -1,3 +1,5 @@
+![Nikos Georgakis — Warehouse & Production Systems Engineering](assets/banner-pcb-dark.png)
+
 # Nikolaos (Nikos) Georgakis
 
 Vendor-independent software and infrastructure engineer working across warehouse and production systems, backend integrations, Linux/DevOps, industrial printing and practical AI/MCP tooling.
