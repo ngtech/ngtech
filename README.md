@@ -23,4 +23,4 @@ Most of my commercial work lives in private client repositories. Public reposito
 - **[liamcain/obsidian-creases#74](https://github.com/liamcain/obsidian-creases/pull/74)** — preserve existing folds on template insertion *(submitted)*
 
 ### Profiles & credentials
-- [NGTECH](https://ngtech.eu) · [LinkedIn](https://www.linkedin.com/in/nikos-georgakis) · [GitLab](https://gitlab.com/georgakis) · [Credly](https://www.credly.com/users/nikolaos-georgakis) · [LFX](https://app.lfx.dev/u/nikosg)
+- [georgakis.gr](https://georgakis.gr) · [NGTECH](https://ngtech.eu) · [LinkedIn](https://www.linkedin.com/in/nikos-georgakis) · [GitLab](https://gitlab.com/georgakis) · [Credly](https://www.credly.com/users/nikolaos-georgakis) · [LFX](https://app.lfx.dev/u/nikosg)
