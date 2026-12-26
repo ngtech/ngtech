@@ -13,6 +13,7 @@ Most of my commercial work lives in private client repositories. Public reposito
 
 ### Ports & packages
 - **[ngtech/homebrew-tap](https://github.com/ngtech/homebrew-tap)** — personal Homebrew tap for patched macOS Apple Silicon builds (`brew tap ngtech/tap && brew trust --tap ngtech/tap`, starting with [x2goclient-macos](https://github.com/ngtech/x2goclient-macos)).
+- **[ngtech/scoop-bucket](https://github.com/ngtech/scoop-bucket)** — Scoop bucket for portable Windows x64 builds (`scoop bucket add ngtech https://github.com/ngtech/scoop-bucket && scoop install ngtech/virt-manager`, starting with experimental/unsigned [virt-manager-windows](https://github.com/ngtech/virt-manager-windows) featuring native `libssh` Windows OpenSSH agent pipe and loopback SPICE/VNC forwarding).
 
 ### Selected upstream contributions
 - **[alainm23/planify#2058](https://github.com/alainm23/planify/pull/2058)** — macOS build port and experimental DMG installer *(merged)*
@@ -22,4 +23,4 @@ Most of my commercial work lives in private client repositories. Public reposito
 - **[liamcain/obsidian-creases#74](https://github.com/liamcain/obsidian-creases/pull/74)** — preserve existing folds on template insertion *(submitted)*
 
 ### Profiles & credentials
-- [LinkedIn](https://www.linkedin.com/in/nikos-georgakis) · [GitLab](https://gitlab.com/georgakis) · [Credly](https://www.credly.com/users/nikolaos-georgakis) · [LFX](https://app.lfx.dev/u/nikosg)
+- [NGTECH](https://ngtech.eu) · [LinkedIn](https://www.linkedin.com/in/nikos-georgakis) · [GitLab](https://gitlab.com/georgakis) · [Credly](https://www.credly.com/users/nikolaos-georgakis) · [LFX](https://app.lfx.dev/u/nikosg)
